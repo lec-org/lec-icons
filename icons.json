@@ -493,5 +493,14 @@
     "file": "tools/line.png",
     "license": "用户提供，未另行声明许可",
     "source": "https://github.com/lec-org/lec-editor/blob/main/crates/zed/resources/app-icon%402x.png"
+  },
+  {
+    "name": "orbit",
+    "label": "Orbit",
+    "component": "OrbitIcon",
+    "category": "tool",
+    "file": "tools/orbit.png",
+    "license": "LEC 软件工作室原创",
+    "source": "https://github.com/lec-org/lec-orbit/blob/main/build/icon.png"
   }
 ]

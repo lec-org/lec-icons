@@ -57,3 +57,4 @@ export { VsCodeIcon } from "./brand/tools/vscode.js";
 export { FigmaIcon } from "./brand/tools/figma.js";
 export { MarkdownIcon } from "./brand/tools/markdown.js";
 export { LineIcon } from "./brand/tools/line.js";
+export { OrbitIcon } from "./brand/tools/orbit.js";

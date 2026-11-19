@@ -12,7 +12,7 @@ npm install @lec-space/icons@1.0.0
 
 LEC 项目共用的 workspace 图标包，提供带原始配色的品牌图标、Lucide 界面图标和原始素材。
 
-当前包含 55 个品牌图标（53 个 SVG、仓颉与 line 原始 PNG）与 57 个界面图标。完整清单、来源及许可证记录在 [icons.json](icons.json) 和 [ui-icons.json](ui-icons.json)。
+当前包含 56 个品牌图标（53 个 SVG、仓颉、line 与 Orbit 原始 PNG）与 57 个界面图标。完整清单、来源及许可证记录在 [icons.json](icons.json) 和 [ui-icons.json](ui-icons.json)。
 
 ## React 用法
 
@@ -47,7 +47,7 @@ import pythonUrl from '@lec-space/icons/assets/languages/python.svg';
 | 语言与网页基础 | C、C++、C#、Python、Java、JavaScript、TypeScript、Go、Rust、Zig、仓颉、Kotlin、Swift、Ruby、PHP、Dart、Scala、Elixir、Erlang、Racket、Lua、Bash、HTML5、CSS3 |
 | 框架与运行时 | React、Vue、Angular、Svelte、Next.js、NestJS、Node.js、Bun、Vite、Tailwind CSS、GraphQL |
 | 数据库 | PostgreSQL、MySQL、MongoDB、Redis、SQLite |
-| 开发与部署工具 | Docker、Kubernetes、Git、GitHub、GitLab、Linux、Ubuntu、Nginx、Jenkins、pnpm、npm、VS Code、Figma、Markdown |
+| 开发与部署工具 | Docker、Kubernetes、Git、GitHub、GitLab、Linux、Ubuntu、Nginx、Jenkins、pnpm、npm、VS Code、Figma、Markdown、line、Orbit |
 | 界面操作 | 已有的导航、状态、日历、评测、上传图标，以及复制、下载、用户、设置、通知、明暗模式等 |
 
 `iconCatalog` 只包含品牌清单，可用于搜索和分类。`uiIconNames` 提供界面图标的导出名。
@@ -94,6 +94,7 @@ pnpm --filter @lec-space/icons build
 - 品牌 SVG 来自 Devicon，新增素材固定到清单中记录的上游提交，MIT 许可见 [licenses/devicon-MIT.txt](licenses/devicon-MIT.txt)。
 - 仓颉图标从现有工作台迁入，来源为仓颉官方 VS Code 扩展，保留 PNG 和 [原始许可](licenses/cangjie-Apache-2.0.txt)。
 - line 品牌图标由用户提供，保留原始透明 PNG；来源项目和许可状态见 `icons.json`。
+- Orbit 品牌图标为 LEC 软件工作室原创应用图标，保留原始透明 PNG；来源与许可见 `icons.json`。
 - 界面图标由依赖的 `lucide-react` 提供，ISC 许可及部分图标的 Feather MIT 许可见 [licenses/lucide-ISC-MIT.txt](licenses/lucide-ISC-MIT.txt)。
 
 第三方标识的使用需遵守其品牌规范。
