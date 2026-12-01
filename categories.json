@@ -1,5 +1,12 @@
 [
   {
+    "id": "product",
+    "label": "LEC 产品与品牌",
+    "folder": "products",
+    "kind": "brand",
+    "description": "乐程软件工作室与旗下产品定稿图标"
+  },
+  {
     "id": "language",
     "label": "语言与基础",
     "folder": "languages",

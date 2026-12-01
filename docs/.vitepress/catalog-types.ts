@@ -7,6 +7,11 @@ export interface GalleryIcon {
   kind: 'brand' | 'ui';
   folder: string;
   file?: string;
+  /** 可选：Icon Composer 渲染的默认与深色静态 App Icon 路径。 */
+  appIcons?: {
+    default: string;
+    dark: string;
+  };
   preview: string;
   source: string;
   license: string;

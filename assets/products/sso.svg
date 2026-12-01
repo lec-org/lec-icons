@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="sso-bg" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#337DB7"/>
+      <stop offset="1" stop-color="#184F82"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#sso-bg)"/>
+  <g fill="#B3DCFA"><path d="M490 247 H710 C756 247 786 278 786 323 V699 C786 745 755 777 709 777 H566 V711 H699 Q719 711 719 690 V334 Q719 313 697 313 H490Z"/></g>
+  <g fill="#F4FAFF"><path fill-rule="evenodd" d="M302 300 L514 208 Q542 196 542 226 V706 Q542 727 521 737 L314 823 Q278 837 278 800 V342 Q278 311 302 300Z M462 512 C448 517 438 532 438 550 C438 567 449 575 463 570 C478 565 488 550 488 533 C488 516 477 507 462 512Z"/></g>
+</svg>

@@ -9,6 +9,11 @@ interface IconSource {
   component: string;
   category: string;
   file: string;
+  /** 可选：Apple Icon Composer 渲染的默认与深色静态 App Icon 路径（仅静态引用，不内联进 TSX）。 */
+  appIcons?: {
+    default: string;
+    dark: string;
+  };
   license: string;
   source: string;
 }

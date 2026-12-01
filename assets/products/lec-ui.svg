@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="lec-ui-bg" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FBFDFF"/>
+      <stop offset="1" stop-color="#C1D4E9"/>
+    </linearGradient>
+    <linearGradient id="lec-ui-u" x1="96.75" y1="29" x2="96.75" y2="174" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#338BEB"/>
+      <stop offset="1" stop-color="#164694"/>
+    </linearGradient>
+    <linearGradient id="lec-ui-pill" x1="138" y1="16.5" x2="138" y2="58.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#82F2D6"/>
+      <stop offset="1" stop-color="#008776"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#lec-ui-bg)"/>
+  <rect x="3" y="3" width="1018" height="1018" rx="225" stroke="#145FB9" stroke-opacity="0.12" stroke-width="6"/>
+  <g transform="translate(64 64) scale(4.6666667)">
+    <path d="M22.5 54C22.5 47.7 26.1 42.3 31.95 40.05L57.9 30C63.6 27.75 69 31.8 69 37.65V102.75C69 120.6 79.65 132 96.75 132C113.85 132 124.5 120.6 124.5 102.75V84C124.5 77.4 129.9 72 136.5 72H159C165.6 72 171 77.4 171 84V102.75C171 144.6 141.6 174 96.75 174C51.9 174 22.5 144.6 22.5 102.75V54Z" fill="url(#lec-ui-u)"/>
+    <path d="M126 16.5H150C161.55 16.5 171 25.95 171 37.5C171 49.05 161.55 58.5 150 58.5H126C114.45 58.5 105 49.05 105 37.5C105 25.95 114.45 16.5 126 16.5Z" fill="url(#lec-ui-pill)"/>
+  </g>
+</svg>

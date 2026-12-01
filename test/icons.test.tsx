@@ -35,20 +35,36 @@ test('默认作为装饰图标，有名称时提供无障碍语义，允许覆�
   expect(named).toContain('class="language"');
 });
 
-test('通用界面图标沿用 currentColor，仓颉保留原始 PNG', () => {
+test('通用界面图标沿用 currentColor，仓颉保留原始 PNG，LEC 产品图标均为纯矢量 SVG', () => {
   expect(renderToStaticMarkup(<Search size={18} />)).toContain('stroke="currentColor"');
   expect(renderToStaticMarkup(<icons.CangjieIcon />)).toContain('data:image/png;base64,');
-  expect(iconCatalog.filter((icon) => icon.file.endsWith('.svg'))).toHaveLength(53);
+  expect(iconCatalog.filter((icon) => icon.file.endsWith('.svg'))).toHaveLength(60);
+  expect(renderToStaticMarkup(<icons.LineIcon />)).not.toContain('data:image/png;base64,');
+  expect(renderToStaticMarkup(<icons.OrbitIcon />)).not.toContain('data:image/png;base64,');
 });
 
-test('分类、单图标和旧入口导出同一组件，旧素材别名仍可解析', async () => {
+test('分类、单图标和旧入口导出同一组件，静态素材与 App Icon PNG 均可解析', async () => {
   const language = await import('@lec-space/icons/languages');
+  const products = await import('@lec-space/icons/products');
   const single = await import('@lec-space/icons/icons/python');
+  const singleLine = await import('@lec-space/icons/icons/line');
+  const singleOrbit = await import('@lec-space/icons/icons/orbit');
   const actions = await import('@lec-space/icons/ui/actions');
   expect(language.PythonIcon).toBe(PythonIcon);
   expect(single.PythonIcon).toBe(PythonIcon);
+  expect(products.LineIcon).toBe(icons.LineIcon);
+  expect(products.OrbitIcon).toBe(icons.OrbitIcon);
+  expect(products.SsoIcon).toBe(icons.SsoIcon);
+  expect(products.DocIcon).toBe(icons.DocIcon);
+  expect(products.DevtronIcon).toBe(icons.DevtronIcon);
+  expect(products.LecUiIcon).toBe(icons.LecUiIcon);
+  expect(products.LecStudioIcon).toBe(icons.LecStudioIcon);
+  expect(singleLine.LineIcon).toBe(icons.LineIcon);
+  expect(singleOrbit.OrbitIcon).toBe(icons.OrbitIcon);
   expect(actions.Search).toBe(Search);
   const asset = import.meta.resolve('@lec-space/icons/assets/python.svg');
   expect(asset).toEndWith('/assets/languages/python.svg');
   expect(await Bun.file(new URL(asset)).exists()).toBe(true);
+  const appIcon = import.meta.resolve('@lec-space/icons/assets/products/app-icons/lec-ui-default.png');
+  expect(await Bun.file(new URL(appIcon)).exists()).toBe(true);
 });

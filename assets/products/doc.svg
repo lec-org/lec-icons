@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="doc-bg" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFCF4"/>
+      <stop offset="1" stop-color="#EAE5D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#doc-bg)"/>
+  <rect x="3" y="3" width="1018" height="1018" rx="225" stroke="#8C7E5D" stroke-opacity="0.12" stroke-width="6"/>
+  <g fill="#5288B2"><path d="M510 709 C591 632 671 614 764 572 C786 562 804 550 822 536 L802 606 C799 620 787 634 772 641 C685 680 604 690 515 748 C503 756 495 752 496 744 Z"/></g>
+  <g fill="#1A5E9A"><path d="M165 335 C265 330 381 354 447 418 C473 444 486 475 488 515 L496 702 C496 715 486 720 477 710 C412 633 310 601 226 589 C213 587 205 581 202 566 L153 354 C150 343 155 336 165 335 Z"/></g>
+  <g fill="#297DB6"><path d="M516 666 L509 515 C507 473 518 437 545 402 C606 323 724 273 844 249 C857 246 865 252 859 267 L788 467 C779 494 764 511 738 526 C661 567 585 590 528 670 C523 677 516 676 516 666 Z"/></g>
+</svg>

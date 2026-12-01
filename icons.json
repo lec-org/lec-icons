@@ -486,21 +486,90 @@
     "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/markdown/markdown-original.svg"
   },
   {
+    "name": "lec-studio",
+    "label": "乐程软件工作室",
+    "component": "LecStudioIcon",
+    "category": "product",
+    "file": "products/lec-studio.svg",
+    "license": "LEC 软件工作室原创",
+    "source": "https://github.com/lec-org"
+  },
+  {
     "name": "line",
-    "label": "line",
+    "label": "Line",
     "component": "LineIcon",
-    "category": "tool",
-    "file": "tools/line.png",
-    "license": "用户提供，未另行声明许可",
-    "source": "https://github.com/lec-org/lec-editor/blob/main/crates/zed/resources/app-icon%402x.png"
+    "category": "product",
+    "file": "products/line.svg",
+    "appIcons": {
+      "default": "products/app-icons/line-default.png",
+      "dark": "products/app-icons/line-dark.png"
+    },
+    "license": "LEC 软件工作室原创",
+    "source": "https://github.com/lec-org/lec-editor"
   },
   {
     "name": "orbit",
     "label": "Orbit",
     "component": "OrbitIcon",
-    "category": "tool",
-    "file": "tools/orbit.png",
+    "category": "product",
+    "file": "products/orbit.svg",
+    "appIcons": {
+      "default": "products/app-icons/orbit-default.png",
+      "dark": "products/app-icons/orbit-dark.png"
+    },
     "license": "LEC 软件工作室原创",
-    "source": "https://github.com/lec-org/lec-orbit/blob/main/build/icon.png"
+    "source": "https://github.com/lec-org/lec-orbit"
+  },
+  {
+    "name": "sso",
+    "label": "SSO",
+    "component": "SsoIcon",
+    "category": "product",
+    "file": "products/sso.svg",
+    "appIcons": {
+      "default": "products/app-icons/sso-default.png",
+      "dark": "products/app-icons/sso-dark.png"
+    },
+    "license": "LEC 软件工作室原创",
+    "source": "https://github.com/lec-org/lec-sso"
+  },
+  {
+    "name": "doc",
+    "label": "Doc",
+    "component": "DocIcon",
+    "category": "product",
+    "file": "products/doc.svg",
+    "appIcons": {
+      "default": "products/app-icons/doc-default.png",
+      "dark": "products/app-icons/doc-dark.png"
+    },
+    "license": "LEC 软件工作室原创",
+    "source": "https://github.com/lec-org"
+  },
+  {
+    "name": "devtron",
+    "label": "devtron",
+    "component": "DevtronIcon",
+    "category": "product",
+    "file": "products/devtron.svg",
+    "appIcons": {
+      "default": "products/app-icons/devtron-default.png",
+      "dark": "products/app-icons/devtron-dark.png"
+    },
+    "license": "Apache-2.0（改编自 Devtron）",
+    "source": "https://github.com/devtron-labs/dashboard"
+  },
+  {
+    "name": "lec-ui",
+    "label": "lec-space/ui",
+    "component": "LecUiIcon",
+    "category": "product",
+    "file": "products/lec-ui.svg",
+    "appIcons": {
+      "default": "products/app-icons/lec-ui-default.png",
+      "dark": "products/app-icons/lec-ui-dark.png"
+    },
+    "license": "LEC 软件工作室原创",
+    "source": "https://github.com/lec-org/lec-ui"
   }
 ]

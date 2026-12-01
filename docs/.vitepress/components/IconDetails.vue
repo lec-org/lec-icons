@@ -11,13 +11,27 @@ const props = defineProps<Props>();
 const emit = defineEmits<{ close: [] }>();
 const dialog = ref<HTMLDialogElement>();
 const mode = ref('root');
+/** 将连字符图标名转为合法的驼峰变量名，例如 lec-ui -> lecUi。 */
+function toCamel(name: string) {
+  return name.replace(/-([a-z0-9])/g, (_, ch: string) => ch.toUpperCase());
+}
 const snippet = computed(() => {
   const icon = props.icon;
   if (!icon) return '';
   if (mode.value === 'asset' && icon.file) {
-    const variable = icon.name + 'Url';
+    const variable = toCamel(icon.name) + 'Url';
     return "import " + variable + " from '@lec-space/icons/assets/" + icon.file + "';\n\n"
       + '<img src={' + variable + '} alt="' + icon.label + '" width={24} height={24} />';
+  }
+  if (mode.value === 'app-default' && icon.appIcons) {
+    const variable = toCamel(icon.name) + 'AppIconUrl';
+    return "import " + variable + " from '@lec-space/icons/assets/" + icon.appIcons.default + "';\n\n"
+      + '<img src={' + variable + '} alt="' + icon.label + '" width={64} height={64} />';
+  }
+  if (mode.value === 'app-dark' && icon.appIcons) {
+    const variable = toCamel(icon.name) + 'AppIconDarkUrl';
+    return "import " + variable + " from '@lec-space/icons/assets/" + icon.appIcons.dark + "';\n\n"
+      + '<img src={' + variable + '} alt="' + icon.label + '" width={64} height={64} />';
   }
   const path = mode.value === 'category'
     ? '@lec-space/icons/' + (icon.kind === 'ui' ? 'ui/' : '') + icon.folder
@@ -62,6 +76,8 @@ function closeBackdrop(event: MouseEvent) {
           <option value="root">统一入口</option>
           <option value="category">分类入口</option>
           <option v-if="icon.file" value="asset">{{ icon.file.endsWith('.svg') ? '原始 SVG' : '原始 PNG' }}</option>
+          <option v-if="icon.appIcons" value="app-default">App 图标 PNG（默认）</option>
+          <option v-if="icon.appIcons" value="app-dark">App 图标 PNG（深色）</option>
         </select>
       </label>
       <CopyCode :code="snippet" />
@@ -69,6 +85,10 @@ function closeBackdrop(event: MouseEvent) {
         <template v-if="icon.file">
           <dt>素材位置</dt>
           <dd><code>assets/{{ icon.file }}</code></dd>
+        </template>
+        <template v-if="icon.appIcons">
+          <dt>App 图标</dt>
+          <dd><code>assets/{{ icon.appIcons.default }}</code> / <code>assets/{{ icon.appIcons.dark }}</code></dd>
         </template>
         <dt>许可</dt>
         <dd>{{ icon.license }}</dd>

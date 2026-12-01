@@ -3,7 +3,7 @@
 ## 从 npm 安装
 
 ```sh
-npm install @lec-space/icons@1.0.0
+npm install @lec-space/icons@1.1.0
 ```
 
 npm 发布包提供编译后的 ESM、类型声明、原始素材与许可证；消费项目无需编译本库的 TSX 源码。
@@ -47,6 +47,7 @@ export function Toolbar() {
 原始素材和 React 组件使用相同的分类目录。
 
 ```tsx
+import { LecStudioIcon, LineIcon, OrbitIcon, SsoIcon, DocIcon, DevtronIcon, LecUiIcon } from '@lec-space/icons/products';
 import { PythonIcon, CppIcon } from '@lec-space/icons/languages';
 import { ReactIcon, NestJsIcon } from '@lec-space/icons/frameworks';
 import { PostgreSqlIcon } from '@lec-space/icons/databases';
@@ -70,9 +71,13 @@ import { PythonIcon } from '@lec-space/icons/icons/python';
 ```tsx
 import pythonUrl from '@lec-space/icons/assets/languages/python.svg';
 import cangjieUrl from '@lec-space/icons/assets/languages/cangjie.png';
+import lineAppIconUrl from '@lec-space/icons/assets/products/app-icons/line-default.png';
+import lecUiMarkUrl from '@lec-space/icons/assets/products/lec-ui-mark.svg';
 
 <img src={pythonUrl} width={24} height={24} alt="Python" />
 <img src={cangjieUrl} width={24} height={24} alt="仓颉" />
+<img src={lineAppIconUrl} width={64} height={64} alt="Line App Icon" />
+<img src={lecUiMarkUrl} width={24} height={24} alt="lec-space/ui" />
 ```
 
 在 Vue 中使用同一份素材。

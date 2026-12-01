@@ -7,12 +7,14 @@
 ```text
 packages/icons/
 ├── assets/
+│   ├── products/         # LEC 工作室与旗下产品定稿矢量，及 app-icons/ 液态玻璃 PNG
 │   ├── languages/        # 语言、HTML 与 CSS
 │   ├── frameworks/       # 框架、运行时与构建工具
 │   ├── databases/        # 数据库与缓存
 │   └── tools/            # 开发、版本管理与部署
 ├── src/
 │   ├── brand/
+│   │   ├── products/
 │   │   ├── languages/
 │   │   ├── frameworks/
 │   │   ├── databases/
@@ -36,6 +38,7 @@ packages/icons/
 
 | 分类目录 | 收录范围 |
 | --- | --- |
+| products | 乐程软件工作室（A 原貌）与 Line、Orbit、SSO、Doc、devtron、lec-space/ui 定稿图标及 App Icon PNG |
 | languages | C、C++、Python、Java、Zig、仓颉等语言与网页基础标识 |
 | frameworks | React、Vue、NestJS、Bun、Vite 等框架与运行时 |
 | databases | PostgreSQL、MySQL、MongoDB、Redis、SQLite |
