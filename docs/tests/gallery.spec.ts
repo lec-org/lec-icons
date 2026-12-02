@@ -77,3 +77,27 @@ test('手机与暗色布局、界面图标分类导入、指南链接', async ({
   await page.getByRole('link', { name: '查看使用指南' }).click();
   await expect(page.getByRole('heading', { name: /^快速开始/, level: 1 })).toBeVisible();
 });
+
+test('表情库页面数量、图片加载、搜索与引入代码', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await page.goto('/emoji');
+  await expect(page.locator('.emoji-card')).toHaveCount(90);
+  const broken = await page.locator('.emoji-card img').evaluateAll(async (images) => {
+    await Promise.all(images.map(async (image) => {
+      const img = image as HTMLImageElement;
+      img.loading = 'eager';
+      await img.decode().catch(() => undefined);
+    }));
+    return images.filter((image) => !(image as HTMLImageElement).naturalWidth).length;
+  });
+  expect(broken).toBe(0);
+  await page.getByRole('searchbox', { name: '搜索表情' }).fill('DONE');
+  await expect(page.locator('.emoji-card')).toHaveCount(1);
+  await page.getByRole('button', { name: /查看 .*DONE.* 表情/ }).click();
+  const details = page.getByRole('dialog');
+  await expect(details).toBeVisible();
+  await expect(details.locator('pre')).toContainText("from '@lec-space/icons/emoji'");
+  await details.getByRole('button', { name: '关闭详情' }).click();
+  expect(errors).toEqual([]);
+});

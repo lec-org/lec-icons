@@ -3,16 +3,16 @@
 ## npm 安装
 
 ```sh
-npm install @lec-space/icons@1.1.0
+npm install @lec-space/icons@1.3.0
 ```
 
 文档站：[https://lec-org.github.io/lec-icons/](https://lec-org.github.io/lec-icons/)。
 
 本仓库作为 `lec-platform/packages/icons` 子模块维护。开发时从 [Lec Platform](https://github.com/lec-org/lec-platform) 递归检出源码，并在平台根目录执行 `pnpm install --frozen-lockfile`。下文的 workspace 命令均从平台根目录运行。
 
-LEC 项目共用的 workspace 图标包，提供带原始配色的品牌图标、Lucide 界面图标和原始素材。
+LEC 项目共用的 workspace 图标包，提供带原始配色的品牌图标、Lucide 界面图标、3D 表情与原始素材。
 
-当前包含 61 个品牌图标（60 个纯矢量 SVG、仓颉原始 PNG）与 57 个界面图标，并附带 6 款 LEC 产品的 Apple Icon Composer 液态玻璃 App Icon 静态 PNG（默认 / 深色，256×256）。完整清单、来源及许可证记录在 [icons.json](icons.json) 和 [ui-icons.json](ui-icons.json)。
+当前包含 77 个品牌图标（76 个纯矢量 SVG、仓颉原始 PNG）、57 个界面图标与 90 个 3D 表情（78 个 Microsoft Fluent Emoji 3D WebP 与 12 个 LEC 原创 3D PNG），并附带 6 款 LEC 产品的 Apple Icon Composer 液态玻璃 App Icon 静态 PNG（默认 / 深色，256×256）。完整清单、来源及许可证记录在 [icons.json](icons.json)、[ui-icons.json](ui-icons.json) 和 [emoji.json](emoji.json)。
 
 ## React 用法
 
@@ -62,6 +62,19 @@ const databases = iconCatalog.filter((icon) => icon.category === 'database');
 ```
 
 LecOJ 的语言菜单和现有界面图标已改用此包。语言绑定放在应用侧，不影响包在 SSO、文档等其他项目中使用。
+
+### 3D 表情（`@lec-space/icons/emoji`）
+
+表情资产走独立子路径导出，按静态文件 URL 懒加载，不增加主入口 JS 体积：
+
+```tsx
+import { emojiKeyMap, getEmojiAssetUrl, parseEmojiTokens } from '@lec-space/icons/emoji';
+
+const src = getEmojiAssetUrl(emojiKeyMap.DONE); // Lec_Emoji_Done_0，也支持传入 '👍' / '[微笑]' / ':done:'
+const tokens = parseEmojiTokens('上线顺利 🚀 [DONE] [牛]');
+```
+
+新增表情请遵循 [emoji/SKILL.md](emoji/SKILL.md)，本地下载、精抠透明底与同步脚本均位于 `emoji/scripts/`。
 
 ## 浏览图标
 

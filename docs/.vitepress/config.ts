@@ -10,6 +10,7 @@ export default defineConfig({
     siteTitle: 'LEC Icons',
     nav: [
       { text: '图标库', link: '/' },
+      { text: '表情库', link: '/emoji' },
       { text: '快速开始', link: '/guide' },
       { text: '分类与维护', link: '/organization' },
     ],

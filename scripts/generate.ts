@@ -184,6 +184,7 @@ const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
 manifest.exports = {
   '.': './src/index.ts',
   './catalog': './src/catalog.ts',
+  './emoji': './src/emoji/index.ts',
   './ui': './src/ui/index.ts',
   './ui/*': './src/ui/*/index.ts',
   './assets/*': './assets/*',

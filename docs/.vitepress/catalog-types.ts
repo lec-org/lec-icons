@@ -29,3 +29,30 @@ export interface GalleryData {
   icons: GalleryIcon[];
   categories: GalleryCategory[];
 }
+
+export interface EmojiGalleryCategory {
+  id: string;
+  label: string;
+  description: string;
+}
+
+export interface EmojiGalleryItem {
+  key: string;
+  label: string;
+  unicode: string | null;
+  shortcode: string;
+  category: string;
+  kind: 'fluent-3d' | 'custom-3d';
+  file: string;
+  width: number;
+  height: number;
+  keywords: string[];
+  license: string;
+  source: string;
+  preview: string;
+}
+
+export interface EmojiGalleryData {
+  categories: EmojiGalleryCategory[];
+  emojis: EmojiGalleryItem[];
+}

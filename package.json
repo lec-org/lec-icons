@@ -1,12 +1,13 @@
 {
   "name": "@lec-space/icons",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "type": "module",
   "license": "MIT",
   "sideEffects": false,
   "exports": {
     ".": "./src/index.ts",
     "./catalog": "./src/catalog.ts",
+    "./emoji": "./src/emoji/index.ts",
     "./ui": "./src/ui/index.ts",
     "./ui/*": "./src/ui/*/index.ts",
     "./assets/*": "./assets/*",
@@ -178,10 +179,12 @@
     "README.md",
     "icons.json",
     "categories.json",
-    "ui-icons.json"
+    "ui-icons.json",
+    "emoji.json"
   ],
   "scripts": {
-    "generate": "bun scripts/generate.ts",
+    "generate": "bun scripts/generate.ts && bun emoji/scripts/sync-emoji.ts",
+    "generate:emoji": "bun emoji/scripts/sync-emoji.ts",
     "typecheck": "tsc --noEmit",
     "build": "tsc -p tsconfig.build.json",
     "test": "bun test ./test",
@@ -223,6 +226,11 @@
         "types": "./dist/catalog.d.ts",
         "import": "./dist/catalog.js",
         "default": "./dist/catalog.js"
+      },
+      "./emoji": {
+        "types": "./dist/emoji/index.d.ts",
+        "import": "./dist/emoji/index.js",
+        "default": "./dist/emoji/index.js"
       },
       "./ui": {
         "types": "./dist/ui/index.d.ts",
