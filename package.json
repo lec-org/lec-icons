@@ -1,6 +1,6 @@
 {
   "name": "@lec-space/icons",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "module",
   "license": "MIT",
   "sideEffects": false,
@@ -63,6 +63,38 @@
     "./assets/html5.svg": "./assets/languages/html5.svg",
     "./icons/css3": "./src/brand/languages/css3.tsx",
     "./assets/css3.svg": "./assets/languages/css3.svg",
+    "./icons/json": "./src/brand/languages/json.tsx",
+    "./assets/json.svg": "./assets/languages/json.svg",
+    "./icons/yaml": "./src/brand/languages/yaml.tsx",
+    "./assets/yaml.svg": "./assets/languages/yaml.svg",
+    "./icons/sql": "./src/brand/languages/sql.tsx",
+    "./assets/sql.svg": "./assets/languages/sql.svg",
+    "./icons/sass": "./src/brand/languages/sass.tsx",
+    "./assets/sass.svg": "./assets/languages/sass.svg",
+    "./icons/less": "./src/brand/languages/less.tsx",
+    "./assets/less.svg": "./assets/languages/less.svg",
+    "./icons/powershell": "./src/brand/languages/powershell.tsx",
+    "./assets/powershell.svg": "./assets/languages/powershell.svg",
+    "./icons/haskell": "./src/brand/languages/haskell.tsx",
+    "./assets/haskell.svg": "./assets/languages/haskell.svg",
+    "./icons/clojure": "./src/brand/languages/clojure.tsx",
+    "./assets/clojure.svg": "./assets/languages/clojure.svg",
+    "./icons/perl": "./src/brand/languages/perl.tsx",
+    "./assets/perl.svg": "./assets/languages/perl.svg",
+    "./icons/r": "./src/brand/languages/r.tsx",
+    "./assets/r.svg": "./assets/languages/r.svg",
+    "./icons/objectivec": "./src/brand/languages/objectivec.tsx",
+    "./assets/objectivec.svg": "./assets/languages/objectivec.svg",
+    "./icons/arduino": "./src/brand/languages/arduino.tsx",
+    "./assets/arduino.svg": "./assets/languages/arduino.svg",
+    "./icons/wasm": "./src/brand/languages/wasm.tsx",
+    "./assets/wasm.svg": "./assets/languages/wasm.svg",
+    "./icons/fortran": "./src/brand/languages/fortran.tsx",
+    "./assets/fortran.svg": "./assets/languages/fortran.svg",
+    "./icons/visualbasic": "./src/brand/languages/visualbasic.tsx",
+    "./assets/visualbasic.svg": "./assets/languages/visualbasic.svg",
+    "./icons/mermaid": "./src/brand/languages/mermaid.tsx",
+    "./assets/mermaid.svg": "./assets/languages/mermaid.svg",
     "./icons/react": "./src/brand/frameworks/react.tsx",
     "./assets/react.svg": "./assets/frameworks/react.svg",
     "./icons/vuejs": "./src/brand/frameworks/vuejs.tsx",
@@ -372,6 +404,102 @@
         "default": "./dist/brand/languages/css3.js"
       },
       "./assets/css3.svg": "./assets/languages/css3.svg",
+      "./icons/json": {
+        "types": "./dist/brand/languages/json.d.ts",
+        "import": "./dist/brand/languages/json.js",
+        "default": "./dist/brand/languages/json.js"
+      },
+      "./assets/json.svg": "./assets/languages/json.svg",
+      "./icons/yaml": {
+        "types": "./dist/brand/languages/yaml.d.ts",
+        "import": "./dist/brand/languages/yaml.js",
+        "default": "./dist/brand/languages/yaml.js"
+      },
+      "./assets/yaml.svg": "./assets/languages/yaml.svg",
+      "./icons/sql": {
+        "types": "./dist/brand/languages/sql.d.ts",
+        "import": "./dist/brand/languages/sql.js",
+        "default": "./dist/brand/languages/sql.js"
+      },
+      "./assets/sql.svg": "./assets/languages/sql.svg",
+      "./icons/sass": {
+        "types": "./dist/brand/languages/sass.d.ts",
+        "import": "./dist/brand/languages/sass.js",
+        "default": "./dist/brand/languages/sass.js"
+      },
+      "./assets/sass.svg": "./assets/languages/sass.svg",
+      "./icons/less": {
+        "types": "./dist/brand/languages/less.d.ts",
+        "import": "./dist/brand/languages/less.js",
+        "default": "./dist/brand/languages/less.js"
+      },
+      "./assets/less.svg": "./assets/languages/less.svg",
+      "./icons/powershell": {
+        "types": "./dist/brand/languages/powershell.d.ts",
+        "import": "./dist/brand/languages/powershell.js",
+        "default": "./dist/brand/languages/powershell.js"
+      },
+      "./assets/powershell.svg": "./assets/languages/powershell.svg",
+      "./icons/haskell": {
+        "types": "./dist/brand/languages/haskell.d.ts",
+        "import": "./dist/brand/languages/haskell.js",
+        "default": "./dist/brand/languages/haskell.js"
+      },
+      "./assets/haskell.svg": "./assets/languages/haskell.svg",
+      "./icons/clojure": {
+        "types": "./dist/brand/languages/clojure.d.ts",
+        "import": "./dist/brand/languages/clojure.js",
+        "default": "./dist/brand/languages/clojure.js"
+      },
+      "./assets/clojure.svg": "./assets/languages/clojure.svg",
+      "./icons/perl": {
+        "types": "./dist/brand/languages/perl.d.ts",
+        "import": "./dist/brand/languages/perl.js",
+        "default": "./dist/brand/languages/perl.js"
+      },
+      "./assets/perl.svg": "./assets/languages/perl.svg",
+      "./icons/r": {
+        "types": "./dist/brand/languages/r.d.ts",
+        "import": "./dist/brand/languages/r.js",
+        "default": "./dist/brand/languages/r.js"
+      },
+      "./assets/r.svg": "./assets/languages/r.svg",
+      "./icons/objectivec": {
+        "types": "./dist/brand/languages/objectivec.d.ts",
+        "import": "./dist/brand/languages/objectivec.js",
+        "default": "./dist/brand/languages/objectivec.js"
+      },
+      "./assets/objectivec.svg": "./assets/languages/objectivec.svg",
+      "./icons/arduino": {
+        "types": "./dist/brand/languages/arduino.d.ts",
+        "import": "./dist/brand/languages/arduino.js",
+        "default": "./dist/brand/languages/arduino.js"
+      },
+      "./assets/arduino.svg": "./assets/languages/arduino.svg",
+      "./icons/wasm": {
+        "types": "./dist/brand/languages/wasm.d.ts",
+        "import": "./dist/brand/languages/wasm.js",
+        "default": "./dist/brand/languages/wasm.js"
+      },
+      "./assets/wasm.svg": "./assets/languages/wasm.svg",
+      "./icons/fortran": {
+        "types": "./dist/brand/languages/fortran.d.ts",
+        "import": "./dist/brand/languages/fortran.js",
+        "default": "./dist/brand/languages/fortran.js"
+      },
+      "./assets/fortran.svg": "./assets/languages/fortran.svg",
+      "./icons/visualbasic": {
+        "types": "./dist/brand/languages/visualbasic.d.ts",
+        "import": "./dist/brand/languages/visualbasic.js",
+        "default": "./dist/brand/languages/visualbasic.js"
+      },
+      "./assets/visualbasic.svg": "./assets/languages/visualbasic.svg",
+      "./icons/mermaid": {
+        "types": "./dist/brand/languages/mermaid.d.ts",
+        "import": "./dist/brand/languages/mermaid.js",
+        "default": "./dist/brand/languages/mermaid.js"
+      },
+      "./assets/mermaid.svg": "./assets/languages/mermaid.svg",
       "./icons/react": {
         "types": "./dist/brand/frameworks/react.d.ts",
         "import": "./dist/brand/frameworks/react.js",

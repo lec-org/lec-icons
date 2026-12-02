@@ -217,6 +217,150 @@ export const iconCatalog = [
     "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/css3/css3-original.svg"
   },
   {
+    "name": "json",
+    "label": "JSON",
+    "component": "JsonIcon",
+    "category": "language",
+    "file": "languages/json.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/json/json-original.svg"
+  },
+  {
+    "name": "yaml",
+    "label": "YAML",
+    "component": "YamlIcon",
+    "category": "language",
+    "file": "languages/yaml.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/yaml/yaml-original.svg"
+  },
+  {
+    "name": "sql",
+    "label": "SQL",
+    "component": "SqlIcon",
+    "category": "language",
+    "file": "languages/sql.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/azuresqldatabase/azuresqldatabase-original.svg"
+  },
+  {
+    "name": "sass",
+    "label": "Sass / SCSS",
+    "component": "SassIcon",
+    "category": "language",
+    "file": "languages/sass.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/sass/sass-original.svg"
+  },
+  {
+    "name": "less",
+    "label": "Less",
+    "component": "LessIcon",
+    "category": "language",
+    "file": "languages/less.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/less/less-plain-wordmark.svg"
+  },
+  {
+    "name": "powershell",
+    "label": "PowerShell",
+    "component": "PowerShellIcon",
+    "category": "language",
+    "file": "languages/powershell.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/powershell/powershell-original.svg"
+  },
+  {
+    "name": "haskell",
+    "label": "Haskell",
+    "component": "HaskellIcon",
+    "category": "language",
+    "file": "languages/haskell.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/haskell/haskell-original.svg"
+  },
+  {
+    "name": "clojure",
+    "label": "Clojure",
+    "component": "ClojureIcon",
+    "category": "language",
+    "file": "languages/clojure.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/clojure/clojure-original.svg"
+  },
+  {
+    "name": "perl",
+    "label": "Perl",
+    "component": "PerlIcon",
+    "category": "language",
+    "file": "languages/perl.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/perl/perl-original.svg"
+  },
+  {
+    "name": "r",
+    "label": "R",
+    "component": "RIcon",
+    "category": "language",
+    "file": "languages/r.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/r/r-original.svg"
+  },
+  {
+    "name": "objectivec",
+    "label": "Objective-C",
+    "component": "ObjectiveCIcon",
+    "category": "language",
+    "file": "languages/objectivec.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/objectivec/objectivec-plain.svg"
+  },
+  {
+    "name": "arduino",
+    "label": "Arduino",
+    "component": "ArduinoIcon",
+    "category": "language",
+    "file": "languages/arduino.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/arduino/arduino-original.svg"
+  },
+  {
+    "name": "wasm",
+    "label": "WebAssembly",
+    "component": "WebAssemblyIcon",
+    "category": "language",
+    "file": "languages/wasm.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/wasm/wasm-original.svg"
+  },
+  {
+    "name": "fortran",
+    "label": "Fortran",
+    "component": "FortranIcon",
+    "category": "language",
+    "file": "languages/fortran.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/fortran/fortran-original.svg"
+  },
+  {
+    "name": "visualbasic",
+    "label": "Visual Basic",
+    "component": "VisualBasicIcon",
+    "category": "language",
+    "file": "languages/visualbasic.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/visualbasic/visualbasic-original.svg"
+  },
+  {
+    "name": "mermaid",
+    "label": "Mermaid",
+    "component": "MermaidIcon",
+    "category": "language",
+    "file": "languages/mermaid.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/master/icons/mermaid.svg"
+  },
+  {
     "name": "react",
     "label": "React",
     "component": "ReactIcon",
