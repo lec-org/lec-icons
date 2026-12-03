@@ -1,0 +1,50 @@
+:root {
+  --header-height: calc(60px + env(safe-area-inset-top, 0px));
+  color-scheme: light dark;
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+  touch-action: manipulation;
+}
+
+body {
+  margin: 0;
+  background: var(--lg-bg);
+  color: var(--lg-fg);
+  font-family: var(--lg-font-sans);
+  transition: background-color 180ms var(--lg-ease-out), color 180ms var(--lg-ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body { transition: none; }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --lg-border: color-mix(in srgb, var(--lg-fg) 32%, transparent);
+    --lg-border-strong: color-mix(in srgb, var(--lg-fg) 56%, transparent);
+  }
+}
+
+button, a, [role="button"] { touch-action: manipulation; }
+button:focus-visible, a:focus-visible, pre:focus-visible {
+  outline: 2px solid var(--lg-ring);
+  outline-offset: 2px;
+}
+
+@media (max-width: 760px) {
+  :root { --header-height: calc(56px + env(safe-area-inset-top, 0px)); }
+}
+
+@media (pointer: coarse) {
+  input, textarea, select { font-size: 16px; }
+}

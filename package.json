@@ -1,6 +1,6 @@
 {
   "name": "@lec-space/icons",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "type": "module",
   "license": "MIT",
   "sideEffects": false,
@@ -16,6 +16,7 @@
     "./frameworks": "./src/brand/frameworks/index.ts",
     "./databases": "./src/brand/databases/index.ts",
     "./tools": "./src/brand/tools/index.ts",
+    "./platforms": "./src/brand/platforms/index.ts",
     "./icons/cpp": "./src/brand/languages/cpp.tsx",
     "./assets/cpp.svg": "./assets/languages/cpp.svg",
     "./icons/python": "./src/brand/languages/python.tsx",
@@ -169,7 +170,79 @@
     "./icons/devtron": "./src/brand/products/devtron.tsx",
     "./assets/devtron.svg": "./assets/products/devtron.svg",
     "./icons/lec-ui": "./src/brand/products/lec-ui.tsx",
-    "./assets/lec-ui.svg": "./assets/products/lec-ui.svg"
+    "./assets/lec-ui.svg": "./assets/products/lec-ui.svg",
+    "./icons/wechat": "./src/brand/platforms/wechat.tsx",
+    "./assets/wechat.svg": "./assets/platforms/wechat.svg",
+    "./icons/qq": "./src/brand/platforms/qq.tsx",
+    "./assets/qq.svg": "./assets/platforms/qq.svg",
+    "./icons/bilibili": "./src/brand/platforms/bilibili.tsx",
+    "./assets/bilibili.svg": "./assets/platforms/bilibili.svg",
+    "./icons/xiaohongshu": "./src/brand/platforms/xiaohongshu.tsx",
+    "./assets/xiaohongshu.svg": "./assets/platforms/xiaohongshu.svg",
+    "./icons/zhihu": "./src/brand/platforms/zhihu.tsx",
+    "./assets/zhihu.svg": "./assets/platforms/zhihu.svg",
+    "./icons/juejin": "./src/brand/platforms/juejin.tsx",
+    "./assets/juejin.svg": "./assets/platforms/juejin.svg",
+    "./icons/weibo": "./src/brand/platforms/weibo.tsx",
+    "./assets/weibo.svg": "./assets/platforms/weibo.svg",
+    "./icons/gitee": "./src/brand/platforms/gitee.tsx",
+    "./assets/gitee.svg": "./assets/platforms/gitee.svg",
+    "./icons/csdn": "./src/brand/platforms/csdn.tsx",
+    "./assets/csdn.svg": "./assets/platforms/csdn.svg",
+    "./icons/alipay": "./src/brand/platforms/alipay.tsx",
+    "./assets/alipay.svg": "./assets/platforms/alipay.svg",
+    "./icons/douban": "./src/brand/platforms/douban.tsx",
+    "./assets/douban.svg": "./assets/platforms/douban.svg",
+    "./icons/netease-cloud-music": "./src/brand/platforms/netease-cloud-music.tsx",
+    "./assets/netease-cloud-music.svg": "./assets/platforms/netease-cloud-music.svg",
+    "./icons/v2ex": "./src/brand/platforms/v2ex.tsx",
+    "./assets/v2ex.svg": "./assets/platforms/v2ex.svg",
+    "./icons/douyin": "./src/brand/platforms/douyin.tsx",
+    "./assets/douyin.svg": "./assets/platforms/douyin.svg",
+    "./icons/kuaishou": "./src/brand/platforms/kuaishou.tsx",
+    "./assets/kuaishou.svg": "./assets/platforms/kuaishou.svg",
+    "./icons/x": "./src/brand/platforms/x.tsx",
+    "./assets/x.svg": "./assets/platforms/x.svg",
+    "./icons/baidu": "./src/brand/platforms/baidu.tsx",
+    "./assets/baidu.svg": "./assets/platforms/baidu.svg",
+    "./icons/bluesky": "./src/brand/platforms/bluesky.tsx",
+    "./assets/bluesky.svg": "./assets/platforms/bluesky.svg",
+    "./icons/whatsapp": "./src/brand/platforms/whatsapp.tsx",
+    "./assets/whatsapp.svg": "./assets/platforms/whatsapp.svg",
+    "./icons/mastodon": "./src/brand/platforms/mastodon.tsx",
+    "./assets/mastodon.svg": "./assets/platforms/mastodon.svg",
+    "./icons/leetcode": "./src/brand/platforms/leetcode.tsx",
+    "./assets/leetcode.svg": "./assets/platforms/leetcode.svg",
+    "./icons/twitch": "./src/brand/platforms/twitch.tsx",
+    "./assets/twitch.svg": "./assets/platforms/twitch.svg",
+    "./icons/notion": "./src/brand/platforms/notion.tsx",
+    "./assets/notion.svg": "./assets/platforms/notion.svg",
+    "./icons/rss": "./src/brand/platforms/rss.tsx",
+    "./assets/rss.svg": "./assets/platforms/rss.svg",
+    "./icons/codeforces": "./src/brand/platforms/codeforces.tsx",
+    "./assets/codeforces.svg": "./assets/platforms/codeforces.svg",
+    "./icons/stackoverflow": "./src/brand/platforms/stackoverflow.tsx",
+    "./assets/stackoverflow.svg": "./assets/platforms/stackoverflow.svg",
+    "./icons/medium": "./src/brand/platforms/medium.tsx",
+    "./assets/medium.svg": "./assets/platforms/medium.svg",
+    "./icons/huggingface": "./src/brand/platforms/huggingface.tsx",
+    "./assets/huggingface.svg": "./assets/platforms/huggingface.svg",
+    "./icons/facebook": "./src/brand/platforms/facebook.tsx",
+    "./assets/facebook.svg": "./assets/platforms/facebook.svg",
+    "./icons/threads": "./src/brand/platforms/threads.tsx",
+    "./assets/threads.svg": "./assets/platforms/threads.svg",
+    "./icons/youtube": "./src/brand/platforms/youtube.tsx",
+    "./assets/youtube.svg": "./assets/platforms/youtube.svg",
+    "./icons/reddit": "./src/brand/platforms/reddit.tsx",
+    "./assets/reddit.svg": "./assets/platforms/reddit.svg",
+    "./icons/instagram": "./src/brand/platforms/instagram.tsx",
+    "./assets/instagram.svg": "./assets/platforms/instagram.svg",
+    "./icons/discord": "./src/brand/platforms/discord.tsx",
+    "./assets/discord.svg": "./assets/platforms/discord.svg",
+    "./icons/telegram": "./src/brand/platforms/telegram.tsx",
+    "./assets/telegram.svg": "./assets/platforms/telegram.svg",
+    "./icons/slack": "./src/brand/platforms/slack.tsx",
+    "./assets/slack.svg": "./assets/platforms/slack.svg"
   },
   "files": [
     "dist",
@@ -267,6 +340,11 @@
         "types": "./dist/brand/tools/index.d.ts",
         "import": "./dist/brand/tools/index.js",
         "default": "./dist/brand/tools/index.js"
+      },
+      "./platforms": {
+        "types": "./dist/brand/platforms/index.d.ts",
+        "import": "./dist/brand/platforms/index.js",
+        "default": "./dist/brand/platforms/index.js"
       },
       "./icons/cpp": {
         "types": "./dist/brand/languages/cpp.d.ts",
@@ -729,7 +807,223 @@
         "import": "./dist/brand/products/lec-ui.js",
         "default": "./dist/brand/products/lec-ui.js"
       },
-      "./assets/lec-ui.svg": "./assets/products/lec-ui.svg"
+      "./assets/lec-ui.svg": "./assets/products/lec-ui.svg",
+      "./icons/wechat": {
+        "types": "./dist/brand/platforms/wechat.d.ts",
+        "import": "./dist/brand/platforms/wechat.js",
+        "default": "./dist/brand/platforms/wechat.js"
+      },
+      "./assets/wechat.svg": "./assets/platforms/wechat.svg",
+      "./icons/qq": {
+        "types": "./dist/brand/platforms/qq.d.ts",
+        "import": "./dist/brand/platforms/qq.js",
+        "default": "./dist/brand/platforms/qq.js"
+      },
+      "./assets/qq.svg": "./assets/platforms/qq.svg",
+      "./icons/bilibili": {
+        "types": "./dist/brand/platforms/bilibili.d.ts",
+        "import": "./dist/brand/platforms/bilibili.js",
+        "default": "./dist/brand/platforms/bilibili.js"
+      },
+      "./assets/bilibili.svg": "./assets/platforms/bilibili.svg",
+      "./icons/xiaohongshu": {
+        "types": "./dist/brand/platforms/xiaohongshu.d.ts",
+        "import": "./dist/brand/platforms/xiaohongshu.js",
+        "default": "./dist/brand/platforms/xiaohongshu.js"
+      },
+      "./assets/xiaohongshu.svg": "./assets/platforms/xiaohongshu.svg",
+      "./icons/zhihu": {
+        "types": "./dist/brand/platforms/zhihu.d.ts",
+        "import": "./dist/brand/platforms/zhihu.js",
+        "default": "./dist/brand/platforms/zhihu.js"
+      },
+      "./assets/zhihu.svg": "./assets/platforms/zhihu.svg",
+      "./icons/juejin": {
+        "types": "./dist/brand/platforms/juejin.d.ts",
+        "import": "./dist/brand/platforms/juejin.js",
+        "default": "./dist/brand/platforms/juejin.js"
+      },
+      "./assets/juejin.svg": "./assets/platforms/juejin.svg",
+      "./icons/weibo": {
+        "types": "./dist/brand/platforms/weibo.d.ts",
+        "import": "./dist/brand/platforms/weibo.js",
+        "default": "./dist/brand/platforms/weibo.js"
+      },
+      "./assets/weibo.svg": "./assets/platforms/weibo.svg",
+      "./icons/gitee": {
+        "types": "./dist/brand/platforms/gitee.d.ts",
+        "import": "./dist/brand/platforms/gitee.js",
+        "default": "./dist/brand/platforms/gitee.js"
+      },
+      "./assets/gitee.svg": "./assets/platforms/gitee.svg",
+      "./icons/csdn": {
+        "types": "./dist/brand/platforms/csdn.d.ts",
+        "import": "./dist/brand/platforms/csdn.js",
+        "default": "./dist/brand/platforms/csdn.js"
+      },
+      "./assets/csdn.svg": "./assets/platforms/csdn.svg",
+      "./icons/alipay": {
+        "types": "./dist/brand/platforms/alipay.d.ts",
+        "import": "./dist/brand/platforms/alipay.js",
+        "default": "./dist/brand/platforms/alipay.js"
+      },
+      "./assets/alipay.svg": "./assets/platforms/alipay.svg",
+      "./icons/douban": {
+        "types": "./dist/brand/platforms/douban.d.ts",
+        "import": "./dist/brand/platforms/douban.js",
+        "default": "./dist/brand/platforms/douban.js"
+      },
+      "./assets/douban.svg": "./assets/platforms/douban.svg",
+      "./icons/netease-cloud-music": {
+        "types": "./dist/brand/platforms/netease-cloud-music.d.ts",
+        "import": "./dist/brand/platforms/netease-cloud-music.js",
+        "default": "./dist/brand/platforms/netease-cloud-music.js"
+      },
+      "./assets/netease-cloud-music.svg": "./assets/platforms/netease-cloud-music.svg",
+      "./icons/v2ex": {
+        "types": "./dist/brand/platforms/v2ex.d.ts",
+        "import": "./dist/brand/platforms/v2ex.js",
+        "default": "./dist/brand/platforms/v2ex.js"
+      },
+      "./assets/v2ex.svg": "./assets/platforms/v2ex.svg",
+      "./icons/douyin": {
+        "types": "./dist/brand/platforms/douyin.d.ts",
+        "import": "./dist/brand/platforms/douyin.js",
+        "default": "./dist/brand/platforms/douyin.js"
+      },
+      "./assets/douyin.svg": "./assets/platforms/douyin.svg",
+      "./icons/kuaishou": {
+        "types": "./dist/brand/platforms/kuaishou.d.ts",
+        "import": "./dist/brand/platforms/kuaishou.js",
+        "default": "./dist/brand/platforms/kuaishou.js"
+      },
+      "./assets/kuaishou.svg": "./assets/platforms/kuaishou.svg",
+      "./icons/x": {
+        "types": "./dist/brand/platforms/x.d.ts",
+        "import": "./dist/brand/platforms/x.js",
+        "default": "./dist/brand/platforms/x.js"
+      },
+      "./assets/x.svg": "./assets/platforms/x.svg",
+      "./icons/baidu": {
+        "types": "./dist/brand/platforms/baidu.d.ts",
+        "import": "./dist/brand/platforms/baidu.js",
+        "default": "./dist/brand/platforms/baidu.js"
+      },
+      "./assets/baidu.svg": "./assets/platforms/baidu.svg",
+      "./icons/bluesky": {
+        "types": "./dist/brand/platforms/bluesky.d.ts",
+        "import": "./dist/brand/platforms/bluesky.js",
+        "default": "./dist/brand/platforms/bluesky.js"
+      },
+      "./assets/bluesky.svg": "./assets/platforms/bluesky.svg",
+      "./icons/whatsapp": {
+        "types": "./dist/brand/platforms/whatsapp.d.ts",
+        "import": "./dist/brand/platforms/whatsapp.js",
+        "default": "./dist/brand/platforms/whatsapp.js"
+      },
+      "./assets/whatsapp.svg": "./assets/platforms/whatsapp.svg",
+      "./icons/mastodon": {
+        "types": "./dist/brand/platforms/mastodon.d.ts",
+        "import": "./dist/brand/platforms/mastodon.js",
+        "default": "./dist/brand/platforms/mastodon.js"
+      },
+      "./assets/mastodon.svg": "./assets/platforms/mastodon.svg",
+      "./icons/leetcode": {
+        "types": "./dist/brand/platforms/leetcode.d.ts",
+        "import": "./dist/brand/platforms/leetcode.js",
+        "default": "./dist/brand/platforms/leetcode.js"
+      },
+      "./assets/leetcode.svg": "./assets/platforms/leetcode.svg",
+      "./icons/twitch": {
+        "types": "./dist/brand/platforms/twitch.d.ts",
+        "import": "./dist/brand/platforms/twitch.js",
+        "default": "./dist/brand/platforms/twitch.js"
+      },
+      "./assets/twitch.svg": "./assets/platforms/twitch.svg",
+      "./icons/notion": {
+        "types": "./dist/brand/platforms/notion.d.ts",
+        "import": "./dist/brand/platforms/notion.js",
+        "default": "./dist/brand/platforms/notion.js"
+      },
+      "./assets/notion.svg": "./assets/platforms/notion.svg",
+      "./icons/rss": {
+        "types": "./dist/brand/platforms/rss.d.ts",
+        "import": "./dist/brand/platforms/rss.js",
+        "default": "./dist/brand/platforms/rss.js"
+      },
+      "./assets/rss.svg": "./assets/platforms/rss.svg",
+      "./icons/codeforces": {
+        "types": "./dist/brand/platforms/codeforces.d.ts",
+        "import": "./dist/brand/platforms/codeforces.js",
+        "default": "./dist/brand/platforms/codeforces.js"
+      },
+      "./assets/codeforces.svg": "./assets/platforms/codeforces.svg",
+      "./icons/stackoverflow": {
+        "types": "./dist/brand/platforms/stackoverflow.d.ts",
+        "import": "./dist/brand/platforms/stackoverflow.js",
+        "default": "./dist/brand/platforms/stackoverflow.js"
+      },
+      "./assets/stackoverflow.svg": "./assets/platforms/stackoverflow.svg",
+      "./icons/medium": {
+        "types": "./dist/brand/platforms/medium.d.ts",
+        "import": "./dist/brand/platforms/medium.js",
+        "default": "./dist/brand/platforms/medium.js"
+      },
+      "./assets/medium.svg": "./assets/platforms/medium.svg",
+      "./icons/huggingface": {
+        "types": "./dist/brand/platforms/huggingface.d.ts",
+        "import": "./dist/brand/platforms/huggingface.js",
+        "default": "./dist/brand/platforms/huggingface.js"
+      },
+      "./assets/huggingface.svg": "./assets/platforms/huggingface.svg",
+      "./icons/facebook": {
+        "types": "./dist/brand/platforms/facebook.d.ts",
+        "import": "./dist/brand/platforms/facebook.js",
+        "default": "./dist/brand/platforms/facebook.js"
+      },
+      "./assets/facebook.svg": "./assets/platforms/facebook.svg",
+      "./icons/threads": {
+        "types": "./dist/brand/platforms/threads.d.ts",
+        "import": "./dist/brand/platforms/threads.js",
+        "default": "./dist/brand/platforms/threads.js"
+      },
+      "./assets/threads.svg": "./assets/platforms/threads.svg",
+      "./icons/youtube": {
+        "types": "./dist/brand/platforms/youtube.d.ts",
+        "import": "./dist/brand/platforms/youtube.js",
+        "default": "./dist/brand/platforms/youtube.js"
+      },
+      "./assets/youtube.svg": "./assets/platforms/youtube.svg",
+      "./icons/reddit": {
+        "types": "./dist/brand/platforms/reddit.d.ts",
+        "import": "./dist/brand/platforms/reddit.js",
+        "default": "./dist/brand/platforms/reddit.js"
+      },
+      "./assets/reddit.svg": "./assets/platforms/reddit.svg",
+      "./icons/instagram": {
+        "types": "./dist/brand/platforms/instagram.d.ts",
+        "import": "./dist/brand/platforms/instagram.js",
+        "default": "./dist/brand/platforms/instagram.js"
+      },
+      "./assets/instagram.svg": "./assets/platforms/instagram.svg",
+      "./icons/discord": {
+        "types": "./dist/brand/platforms/discord.d.ts",
+        "import": "./dist/brand/platforms/discord.js",
+        "default": "./dist/brand/platforms/discord.js"
+      },
+      "./assets/discord.svg": "./assets/platforms/discord.svg",
+      "./icons/telegram": {
+        "types": "./dist/brand/platforms/telegram.d.ts",
+        "import": "./dist/brand/platforms/telegram.js",
+        "default": "./dist/brand/platforms/telegram.js"
+      },
+      "./assets/telegram.svg": "./assets/platforms/telegram.svg",
+      "./icons/slack": {
+        "types": "./dist/brand/platforms/slack.d.ts",
+        "import": "./dist/brand/platforms/slack.js",
+        "default": "./dist/brand/platforms/slack.js"
+      },
+      "./assets/slack.svg": "./assets/platforms/slack.svg"
     }
   },
   "main": "./dist/index.js",

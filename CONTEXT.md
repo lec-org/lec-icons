@@ -1,6 +1,6 @@
 # @lec-space/icons
 
-本仓库维护 LEC 共用的品牌图标、界面图标、3D 表情资产、原始素材及 VitePress 文档站。源码通过 Lec Platform 的 `packages/icons` 子模块固定版本。
+本仓库维护 LEC 共用的品牌图标、界面图标、3D 表情资产、原始素材，以及 React、Vite 与 `@lec-space/ui` 驱动的文档站。源码通过 Lec Platform 的 `packages/icons` 子模块固定版本。
 
 表情资产通过独立子路径 `@lec-space/icons/emoji` 导出，清单位于 `emoji.json`，新增表情的 Skill 与本地脚本沉淀在 `emoji/` 目录。
 

@@ -715,5 +715,329 @@
     },
     "license": "LEC 软件工作室原创",
     "source": "https://github.com/lec-org/lec-ui"
+  },
+  {
+    "name": "wechat",
+    "label": "微信",
+    "component": "WeChatIcon",
+    "category": "platform",
+    "file": "platforms/wechat.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/wechat.svg"
+  },
+  {
+    "name": "qq",
+    "label": "QQ",
+    "component": "QqIcon",
+    "category": "platform",
+    "file": "platforms/qq.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/qq.svg"
+  },
+  {
+    "name": "bilibili",
+    "label": "哔哩哔哩",
+    "component": "BilibiliIcon",
+    "category": "platform",
+    "file": "platforms/bilibili.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/bilibili.svg"
+  },
+  {
+    "name": "xiaohongshu",
+    "label": "小红书",
+    "component": "XiaohongshuIcon",
+    "category": "platform",
+    "file": "platforms/xiaohongshu.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/xiaohongshu.svg"
+  },
+  {
+    "name": "zhihu",
+    "label": "知乎",
+    "component": "ZhihuIcon",
+    "category": "platform",
+    "file": "platforms/zhihu.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/zhihu.svg"
+  },
+  {
+    "name": "juejin",
+    "label": "稀土掘金",
+    "component": "JuejinIcon",
+    "category": "platform",
+    "file": "platforms/juejin.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/juejin.svg"
+  },
+  {
+    "name": "weibo",
+    "label": "微博",
+    "component": "WeiboIcon",
+    "category": "platform",
+    "file": "platforms/weibo.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/sinaweibo.svg"
+  },
+  {
+    "name": "gitee",
+    "label": "Gitee",
+    "component": "GiteeIcon",
+    "category": "platform",
+    "file": "platforms/gitee.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/gitee.svg"
+  },
+  {
+    "name": "csdn",
+    "label": "CSDN",
+    "component": "CsdnIcon",
+    "category": "platform",
+    "file": "platforms/csdn.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/csdn.svg"
+  },
+  {
+    "name": "alipay",
+    "label": "支付宝",
+    "component": "AlipayIcon",
+    "category": "platform",
+    "file": "platforms/alipay.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/alipay.svg"
+  },
+  {
+    "name": "douban",
+    "label": "豆瓣",
+    "component": "DoubanIcon",
+    "category": "platform",
+    "file": "platforms/douban.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/douban.svg"
+  },
+  {
+    "name": "netease-cloud-music",
+    "label": "网易云音乐",
+    "component": "NetEaseCloudMusicIcon",
+    "category": "platform",
+    "file": "platforms/netease-cloud-music.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/neteasecloudmusic.svg"
+  },
+  {
+    "name": "v2ex",
+    "label": "V2EX",
+    "component": "V2exIcon",
+    "category": "platform",
+    "file": "platforms/v2ex.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/v2ex.svg"
+  },
+  {
+    "name": "douyin",
+    "label": "抖音 / TikTok",
+    "component": "DouyinIcon",
+    "category": "platform",
+    "file": "platforms/douyin.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/tiktok.svg"
+  },
+  {
+    "name": "kuaishou",
+    "label": "快手",
+    "component": "KuaishouIcon",
+    "category": "platform",
+    "file": "platforms/kuaishou.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/kuaishou.svg"
+  },
+  {
+    "name": "x",
+    "label": "X (Twitter)",
+    "component": "XIcon",
+    "category": "platform",
+    "file": "platforms/x.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/x.svg"
+  },
+  {
+    "name": "baidu",
+    "label": "百度",
+    "component": "BaiduIcon",
+    "category": "platform",
+    "file": "platforms/baidu.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/baidu.svg"
+  },
+  {
+    "name": "bluesky",
+    "label": "Bluesky",
+    "component": "BlueskyIcon",
+    "category": "platform",
+    "file": "platforms/bluesky.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/bluesky.svg"
+  },
+  {
+    "name": "whatsapp",
+    "label": "WhatsApp",
+    "component": "WhatsAppIcon",
+    "category": "platform",
+    "file": "platforms/whatsapp.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/whatsapp.svg"
+  },
+  {
+    "name": "mastodon",
+    "label": "Mastodon",
+    "component": "MastodonIcon",
+    "category": "platform",
+    "file": "platforms/mastodon.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/mastodon.svg"
+  },
+  {
+    "name": "leetcode",
+    "label": "LeetCode",
+    "component": "LeetCodeIcon",
+    "category": "platform",
+    "file": "platforms/leetcode.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/leetcode.svg"
+  },
+  {
+    "name": "twitch",
+    "label": "Twitch",
+    "component": "TwitchIcon",
+    "category": "platform",
+    "file": "platforms/twitch.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/twitch.svg"
+  },
+  {
+    "name": "notion",
+    "label": "Notion",
+    "component": "NotionIcon",
+    "category": "platform",
+    "file": "platforms/notion.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/notion.svg"
+  },
+  {
+    "name": "rss",
+    "label": "RSS",
+    "component": "RssIcon",
+    "category": "platform",
+    "file": "platforms/rss.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/rss.svg"
+  },
+  {
+    "name": "codeforces",
+    "label": "Codeforces",
+    "component": "CodeforcesIcon",
+    "category": "platform",
+    "file": "platforms/codeforces.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/codeforces.svg"
+  },
+  {
+    "name": "stackoverflow",
+    "label": "Stack Overflow",
+    "component": "StackOverflowIcon",
+    "category": "platform",
+    "file": "platforms/stackoverflow.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/stackoverflow.svg"
+  },
+  {
+    "name": "medium",
+    "label": "Medium",
+    "component": "MediumIcon",
+    "category": "platform",
+    "file": "platforms/medium.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/medium.svg"
+  },
+  {
+    "name": "huggingface",
+    "label": "Hugging Face",
+    "component": "HuggingFaceIcon",
+    "category": "platform",
+    "file": "platforms/huggingface.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/huggingface.svg"
+  },
+  {
+    "name": "facebook",
+    "label": "Facebook",
+    "component": "FacebookIcon",
+    "category": "platform",
+    "file": "platforms/facebook.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/facebook.svg"
+  },
+  {
+    "name": "threads",
+    "label": "Threads",
+    "component": "ThreadsIcon",
+    "category": "platform",
+    "file": "platforms/threads.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/threads.svg"
+  },
+  {
+    "name": "youtube",
+    "label": "YouTube",
+    "component": "YouTubeIcon",
+    "category": "platform",
+    "file": "platforms/youtube.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/youtube.svg"
+  },
+  {
+    "name": "reddit",
+    "label": "Reddit",
+    "component": "RedditIcon",
+    "category": "platform",
+    "file": "platforms/reddit.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/reddit.svg"
+  },
+  {
+    "name": "instagram",
+    "label": "Instagram",
+    "component": "InstagramIcon",
+    "category": "platform",
+    "file": "platforms/instagram.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/instagram.svg"
+  },
+  {
+    "name": "discord",
+    "label": "Discord",
+    "component": "DiscordIcon",
+    "category": "platform",
+    "file": "platforms/discord.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/discord.svg"
+  },
+  {
+    "name": "telegram",
+    "label": "Telegram",
+    "component": "TelegramIcon",
+    "category": "platform",
+    "file": "platforms/telegram.svg",
+    "license": "CC0-1.0",
+    "source": "https://github.com/simple-icons/simple-icons/blob/43ae128a54f326a1f3a5dd64e0b2a18ce14b5e48/icons/telegram.svg"
+  },
+  {
+    "name": "slack",
+    "label": "Slack",
+    "component": "SlackIcon",
+    "category": "platform",
+    "file": "platforms/slack.svg",
+    "license": "MIT",
+    "source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/slack/slack-original.svg"
   }
 ]

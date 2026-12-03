@@ -38,7 +38,7 @@ test('默认作为装饰图标，有名称时提供无障碍语义，允许覆�
 test('通用界面图标沿用 currentColor，仓颉保留原始 PNG，LEC 产品图标均为纯矢量 SVG', () => {
   expect(renderToStaticMarkup(<Search size={18} />)).toContain('stroke="currentColor"');
   expect(renderToStaticMarkup(<icons.CangjieIcon />)).toContain('data:image/png;base64,');
-  expect(iconCatalog.filter((icon) => icon.file.endsWith('.svg'))).toHaveLength(76);
+  expect(iconCatalog.filter((icon) => icon.file.endsWith('.svg'))).toHaveLength(112);
   expect(renderToStaticMarkup(<icons.LineIcon />)).not.toContain('data:image/png;base64,');
   expect(renderToStaticMarkup(<icons.OrbitIcon />)).not.toContain('data:image/png;base64,');
 });
@@ -68,3 +68,65 @@ test('分类、单图标和旧入口导出同一组件，静态素材与 App Ico
   const appIcon = import.meta.resolve('@lec-space/icons/assets/products/app-icons/lec-ui-default.png');
   expect(await Bun.file(new URL(appIcon)).exists()).toBe(true);
 });
+
+test('社区与平台分类和微信单图标入口导出同一组件，微信素材快捷路径与分类路径指向同一文件', async () => {
+  const platforms = await import('@lec-space/icons/platforms');
+  const single = await import('@lec-space/icons/icons/wechat');
+  expect(platforms.WeChatIcon).toBe(icons.WeChatIcon);
+  expect(single.WeChatIcon).toBe(icons.WeChatIcon);
+
+  const asset = import.meta.resolve('@lec-space/icons/assets/wechat.svg');
+  expect(asset).toBe(import.meta.resolve('@lec-space/icons/assets/platforms/wechat.svg'));
+  expect(asset).toEndWith('/assets/platforms/wechat.svg');
+  expect(await Bun.file(new URL(asset)).text()).toContain('fill="#07C160"');
+});
+
+test.each([
+  ['WeChatIcon', '#07C160'],
+  ['QqIcon', '#1EBAFC'],
+  ['BilibiliIcon', '#00A1D6'],
+  ['XiaohongshuIcon', '#FF2442'],
+  ['ZhihuIcon', '#0084FF'],
+  ['JuejinIcon', '#007FFF'],
+  ['WeiboIcon', '#E6162D'],
+  ['GiteeIcon', '#C71D23'],
+  ['CsdnIcon', '#FC5531'],
+  ['AlipayIcon', '#1677FF'],
+  ['DoubanIcon', '#2D963D'],
+  ['NetEaseCloudMusicIcon', '#D43C33'],
+  ['DouyinIcon', '#161823'],
+  ['KuaishouIcon', '#FF4906'],
+  ['V2exIcon', '#1F1F1F'],
+  ['BaiduIcon', '#2932E1'],
+  ['DiscordIcon', '#5865F2'],
+  ['TelegramIcon', '#26A5E4'],
+  ['YouTubeIcon', 'red'],
+  ['RedditIcon', '#FF4500'],
+  ['InstagramIcon', '#FF0069'],
+  ['FacebookIcon', '#0866FF'],
+  ['BlueskyIcon', '#0285FF'],
+  ['WhatsAppIcon', '#25D366'],
+  ['MastodonIcon', '#6364FF'],
+  ['TwitchIcon', '#9146FF'],
+  ['StackOverflowIcon', '#F58025'],
+  ['HuggingFaceIcon', '#FFD21E'],
+  ['LeetCodeIcon', '#FFA116'],
+  ['CodeforcesIcon', '#1F8ACB'],
+  ['RssIcon', 'orange'],
+] as const)('%s 渲染为保留品牌色的纯矢量图标', (component, color) => {
+  const html = renderToStaticMarkup(createElement(icons[component])).toLowerCase();
+  expect(html).toContain(`fill="${color.toLowerCase()}"`);
+  expect(html).not.toContain('<image');
+  expect(html).not.toContain('base64,');
+});
+
+test.each(['XIcon', 'ThreadsIcon', 'NotionIcon', 'MediumIcon', 'SlackIcon'] as const)(
+  '%s 渲染为保留原貌的纯矢量图标',
+  (component) => {
+    const html = renderToStaticMarkup(createElement(icons[component])).toLowerCase();
+    expect(html).toContain('<svg');
+    expect(html).toContain('<path');
+    expect(html).not.toContain('<image');
+    expect(html).not.toContain('base64,');
+  },
+);

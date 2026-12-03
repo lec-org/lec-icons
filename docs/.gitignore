@@ -1,4 +1,3 @@
-.vitepress/cache/
-.vitepress/dist/
+dist/
 test-results/
 playwright-report/

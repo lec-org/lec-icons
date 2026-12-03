@@ -35,6 +35,13 @@
     "description": "版本管理、容器与开发工具"
   },
   {
+    "id": "platform",
+    "label": "社区与平台",
+    "folder": "platforms",
+    "kind": "brand",
+    "description": "国内与全球常用社交、内容与开发者社区平台品牌图标"
+  },
+  {
     "id": "navigation",
     "label": "导航",
     "folder": "navigation",

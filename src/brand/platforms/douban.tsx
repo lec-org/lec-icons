@@ -1,0 +1,10 @@
+/** 自动生成的 豆瓣 图标，来源与许可见 icons.json。 */
+import { IconBase, type IconProps } from '../../IconBase.js';
+
+export function DoubanIcon(props: IconProps) {
+  return (
+    <IconBase viewBox="0 0 24 24" {...props}>
+      <path fill={"#2d963d"} d={"M.51 3.06h22.98V.755H.51zm20.976 2.537v9.608h-2.137l-1.669 5.76H24v2.28H0v-2.28h6.32l-1.67-5.76H2.515V5.597h18.972Zm-5.066 9.608H7.58l1.67 5.76h5.501zM18.367 7.9H5.634v5.025h12.733z"} />
+    </IconBase>
+  );
+}
