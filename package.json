@@ -171,6 +171,8 @@
     "./assets/devtron.svg": "./assets/products/devtron.svg",
     "./icons/lec-ui": "./src/brand/products/lec-ui.tsx",
     "./assets/lec-ui.svg": "./assets/products/lec-ui.svg",
+    "./icons/lec-icons": "./src/brand/products/lec-icons.tsx",
+    "./assets/lec-icons.svg": "./assets/products/lec-icons.svg",
     "./icons/wechat": "./src/brand/platforms/wechat.tsx",
     "./assets/wechat.svg": "./assets/platforms/wechat.svg",
     "./icons/qq": "./src/brand/platforms/qq.tsx",
@@ -808,6 +810,12 @@
         "default": "./dist/brand/products/lec-ui.js"
       },
       "./assets/lec-ui.svg": "./assets/products/lec-ui.svg",
+      "./icons/lec-icons": {
+        "types": "./dist/brand/products/lec-icons.d.ts",
+        "import": "./dist/brand/products/lec-icons.js",
+        "default": "./dist/brand/products/lec-icons.js"
+      },
+      "./assets/lec-icons.svg": "./assets/products/lec-icons.svg",
       "./icons/wechat": {
         "types": "./dist/brand/platforms/wechat.d.ts",
         "import": "./dist/brand/platforms/wechat.js",

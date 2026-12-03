@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { BookOpen, ChevronRight, Grid2X2, Menu, Moon, Search, Shapes, Smile, Sun } from "lucide-react";
-import { LecStudioIcon } from "@lec-space/icons";
+import brandLight from "@lec-space/icons/assets/products/app-icons/lec-icons-default.png";
+import brandDark from "@lec-space/icons/assets/products/app-icons/lec-icons-dark.png";
 import { GlassTabs } from "@lec-space/ui/tabs";
 import { Drawer, DrawerBackdrop, DrawerClose, DrawerContent, DrawerHeader, DrawerTitle, DrawerTrigger } from "@lec-space/ui/drawer";
 import { Button } from "@lec-space/ui/plain-button";
@@ -74,6 +75,16 @@ export function App() {
   const focusTarget = useRef<HTMLElement | string | null>(null);
   const pendingSearch = useRef<SearchTarget | null>(null);
   const { resolvedColorScheme, setColorScheme, toggleColorScheme } = useColorScheme();
+
+  const brandIcon = resolvedColorScheme === "dark" ? brandDark : brandLight;
+
+  useEffect(() => {
+    const favicon = document.querySelector<HTMLLinkElement>('link[rel="icon"]');
+    if (favicon) {
+      favicon.type = "image/png";
+      favicon.href = brandIcon;
+    }
+  }, [brandIcon]);
 
   useEffect(() => {
     const syncScroll = () => setScrolled(window.scrollY > 8);
@@ -183,7 +194,7 @@ export function App() {
             </Drawer>
             <a className={styles.brand} href={routeHref({ page: "icons" })}
               onClick={(event) => followRoute(event, () => selectFromNav({ page: "icons" }))}>
-              <LecStudioIcon size={22} /><span>@lec-space/icons</span>
+              <img src={brandIcon} width={28} height={28} alt="" /><span>@lec-space/icons</span>
             </a>
             <Tag size="sm" tone="brand" className={styles.version}>v{version}</Tag>
           </div>

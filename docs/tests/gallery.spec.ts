@@ -17,7 +17,7 @@ async function chooseImport(dialog: Locator, label: string) {
   await dialog.page().getByRole("option", { name: label, exact: true }).click();
 }
 
-test("首页渲染全部 170 枚真实图标与 6 款 App 图标", async ({ page }) => {
+test("首页渲染全部 171 枚真实图标与 7 款 App 图标", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   page.on("response", (response) => {
@@ -27,8 +27,8 @@ test("首页渲染全部 170 枚真实图标与 6 款 App 图标", async ({ page
   await expect(page.getByRole("heading", { level: 1, name: "为项目选一枚图标。" })).toBeVisible();
   const grid = gallery(page);
   const previews = grid.locator("[data-board] > svg");
-  await expect(grid.locator("[data-gallery-item]")).toHaveCount(170);
-  await expect(previews).toHaveCount(170);
+  await expect(grid.locator("[data-gallery-item]")).toHaveCount(171);
+  await expect(previews).toHaveCount(171);
   expect(await previews.evaluateAll((nodes) => nodes.every((node) => (
     node instanceof SVGSVGElement && node.viewBox.baseVal.width > 0 && node.hasChildNodes()
   )))).toBe(true);
@@ -40,7 +40,7 @@ test("首页渲染全部 170 枚真实图标与 6 款 App 图标", async ({ page
     await img.decode();
     return img.naturalWidth > 0 && img.naturalHeight > 0;
   })).toBe(true);
-  await expectImagesLoaded(page.locator('[aria-label="LEC 产品 App 图标展廊"] img'), 6);
+  await expectImagesLoaded(page.locator('[aria-label="LEC 产品 App 图标展廊"] img'), 7);
   const lineApp = page.getByRole("button", { name: "Line App 图标" });
   await lineApp.click();
   await expectImagesLoaded(page.getByRole("dialog", { name: "Line" }).locator("img"), 2);
@@ -56,14 +56,14 @@ test("目录、维度、分类芯片与浏览预览控制同步", async ({ page 
   const chips = page.getByRole("group", { name: "分类筛选" });
   const types = page.getByRole("tablist", { name: "图标类型" });
 
-  await nav.getByRole("button", { name: "品牌图标 113" }).click();
+  await nav.getByRole("button", { name: "品牌图标 114" }).click();
   await expect(nav.getByRole("link", { name: "数据库 5" })).toHaveCount(0);
-  await nav.getByRole("button", { name: "品牌图标 113" }).click();
-  await nav.getByRole("link", { name: "LEC 产品与品牌 7" }).click();
+  await nav.getByRole("button", { name: "品牌图标 114" }).click();
+  await nav.getByRole("link", { name: "LEC 产品与品牌 8" }).click();
   await expect(page).toHaveURL(/\/icons\?category=product$/);
   await expect(grid.getByRole("button", { name: /^Line LineIcon$/ })).toBeVisible();
-  await expect(grid.locator("[data-gallery-item]")).toHaveCount(7);
-  await expectImagesLoaded(page.locator('[aria-label="LEC 产品 App 图标展廊"] img'), 6);
+  await expect(grid.locator("[data-gallery-item]")).toHaveCount(8);
+  await expectImagesLoaded(page.locator('[aria-label="LEC 产品 App 图标展廊"] img'), 7);
   await chips.getByRole("button", { name: "数据库 5" }).click();
   await expect(page.getByRole("main").getByRole("status")).toHaveText("显示 5 个");
   await chips.getByRole("button", { name: "社区与平台 36" }).click();
@@ -72,20 +72,20 @@ test("目录、维度、分类芯片与浏览预览控制同步", async ({ page 
   await expect(page.getByRole("main").getByRole("status")).toHaveText("显示 5 个");
   await types.getByRole("tab", { name: "界面图标（57）" }).click();
   await expect(grid.locator("[data-gallery-item]")).toHaveCount(57);
-  await types.getByRole("tab", { name: "品牌图标（113）" }).click();
-  await expect(grid.locator("[data-gallery-item]")).toHaveCount(113);
-  await types.getByRole("tab", { name: "全部（170）" }).click();
-  await expect(grid.locator("[data-gallery-item]")).toHaveCount(170);
+  await types.getByRole("tab", { name: "品牌图标（114）" }).click();
+  await expect(grid.locator("[data-gallery-item]")).toHaveCount(114);
+  await types.getByRole("tab", { name: "全部（171）" }).click();
+  await expect(grid.locator("[data-gallery-item]")).toHaveCount(171);
   await page.getByRole("tablist", { name: "图标预览尺寸" }).getByRole("tab", { name: "48px" }).click();
   await expect(grid.locator("svg").first()).toHaveAttribute("width", "48");
   await page.getByRole("tablist", { name: "预览底板", exact: true }).getByRole("tab", { name: "深底" }).click();
-  await expect(grid.locator('[data-board="dark"]')).toHaveCount(170);
+  await expect(grid.locator('[data-board="dark"]')).toHaveCount(171);
   const search = page.getByRole("textbox", { name: "搜索图标" });
   await search.fill("数据库");
   await expect(grid.locator("[data-gallery-item]")).toHaveCount(5);
   await page.getByRole("button", { name: "清除搜索图标" }).click();
   await expect(search).toHaveValue("");
-  await expect(grid.locator("[data-gallery-item]")).toHaveCount(170);
+  await expect(grid.locator("[data-gallery-item]")).toHaveCount(171);
 });
 
 test("搜索品牌图标，检查代码、元数据、复制和焦点恢复", async ({ page, context }) => {
@@ -98,6 +98,7 @@ test("搜索品牌图标，检查代码、元数据、复制和焦点恢复", as
     ["DouyinIcon", "platforms", "douyin.svg"],
     ["PythonIcon", "languages", "python.svg"],
     ["LineIcon", "products", "line.svg"],
+    ["LecIconsIcon", "products", "lec-icons.svg"],
     ["LecUiIcon", "products", "lec-ui.svg"],
   ]) {
     await input.fill(name);
@@ -180,15 +181,28 @@ test("主题切换同步根节点与 App 图标变体，刷新后保留", async 
   await page.goto("./");
   const root = page.locator("html");
   const line = page.getByRole("button", { name: "Line App 图标" }).locator("img");
+  const headerIcon = page.getByRole("banner").locator("img");
+  const galleryIcon = page.getByRole("button", { name: "lec-icons App 图标" }).locator("img");
+  const favicon = page.locator('link[rel="icon"]');
+  async function expectBrand(variant: "default" | "dark") {
+    await expect(galleryIcon).toHaveAttribute("src", new RegExp("lec-icons-" + variant));
+    const url = await galleryIcon.getAttribute("src");
+    await expect(headerIcon).toHaveAttribute("src", url!);
+    await expect(favicon).toHaveAttribute("href", url!);
+  }
+  await expectBrand("default");
   const switcher = page.getByRole("radiogroup", { name: "切换文档站主题" });
   await expect(line).toHaveAttribute("src", /line-default/);
   await switcher.getByRole("radio", { name: "深色" }).click();
   await expect(root).toHaveAttribute("data-theme", "dark");
   await expect(line).toHaveAttribute("src", /line-dark/);
+  await expectBrand("dark");
   await page.reload();
+  await expectBrand("dark");
   await expect(root).toHaveAttribute("data-theme", "dark");
   await switcher.getByRole("radio", { name: "浅色" }).click();
   await expect(root).toHaveAttribute("data-theme", "light");
+  await expectBrand("default");
   await expect(line).toHaveAttribute("src", /line-default/);
 });
 

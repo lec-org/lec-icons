@@ -30,7 +30,7 @@ export const DOC_PAGES: Record<"guide" | "organization", DocPage> = {
           },
           {
             "type": "paragraph",
-            "text": "`@lec-space/icons` 可以从 npm 安装，也可以在 Lec Platform 工作区内引用。当前收录 113 枚品牌图标、57 枚界面图标和 90 枚 3D 表情。React 项目可以使用组件，Vue 或纯图片场景可以引入品牌原始素材。"
+            "text": "`@lec-space/icons` 可以从 npm 安装，也可以在 Lec Platform 工作区内引用。当前收录 114 枚品牌图标、57 枚界面图标和 90 枚 3D 表情。React 项目可以使用组件，Vue 或纯图片场景可以引入品牌原始素材。"
           }
         ]
       },
@@ -75,7 +75,7 @@ export const DOC_PAGES: Record<"guide" | "organization", DocPage> = {
           {
             "type": "code",
             "lang": "tsx",
-            "code": "import { LecStudioIcon, LineIcon, OrbitIcon, SsoIcon, DocIcon, DevtronIcon, LecUiIcon } from '@lec-space/icons/products';\nimport { PythonIcon, CppIcon } from '@lec-space/icons/languages';\nimport { ReactIcon, NestJsIcon } from '@lec-space/icons/frameworks';\nimport { PostgreSqlIcon } from '@lec-space/icons/databases';\nimport { GitHubIcon, DockerIcon } from '@lec-space/icons/tools';\nimport { WeChatIcon } from '@lec-space/icons/platforms';\n\nimport { Search, Copy } from '@lec-space/icons/ui/actions';\nimport { ArrowLeft, House } from '@lec-space/icons/ui/navigation';\nimport { CircleCheck } from '@lec-space/icons/ui/status';"
+            "code": "import { LecStudioIcon, LineIcon, OrbitIcon, SsoIcon, DocIcon, DevtronIcon, LecUiIcon, LecIconsIcon } from '@lec-space/icons/products';\nimport { PythonIcon, CppIcon } from '@lec-space/icons/languages';\nimport { ReactIcon, NestJsIcon } from '@lec-space/icons/frameworks';\nimport { PostgreSqlIcon } from '@lec-space/icons/databases';\nimport { GitHubIcon, DockerIcon } from '@lec-space/icons/tools';\nimport { WeChatIcon } from '@lec-space/icons/platforms';\n\nimport { Search, Copy } from '@lec-space/icons/ui/actions';\nimport { ArrowLeft, House } from '@lec-space/icons/ui/navigation';\nimport { CircleCheck } from '@lec-space/icons/ui/status';"
           },
           {
             "type": "paragraph",
@@ -222,7 +222,7 @@ export const DOC_PAGES: Record<"guide" | "organization", DocPage> = {
             "rows": [
               [
                 "products",
-                "乐程软件工作室（A 原貌）与 Line、Orbit、SSO、Doc、devtron、lec-space/ui 定稿图标及 App Icon PNG"
+                "乐程软件工作室（A 原貌）与 Line、Orbit、SSO、Doc、devtron、lec-space/ui、lec-icons 定稿图标及 App Icon PNG"
               ],
               [
                 "languages",

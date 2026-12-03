@@ -79,6 +79,7 @@ export { SsoIcon } from "./brand/products/sso.js";
 export { DocIcon } from "./brand/products/doc.js";
 export { DevtronIcon } from "./brand/products/devtron.js";
 export { LecUiIcon } from "./brand/products/lec-ui.js";
+export { LecIconsIcon } from "./brand/products/lec-icons.js";
 export { WeChatIcon } from "./brand/platforms/wechat.js";
 export { QqIcon } from "./brand/platforms/qq.js";
 export { BilibiliIcon } from "./brand/platforms/bilibili.js";

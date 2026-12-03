@@ -38,7 +38,7 @@ test('默认作为装饰图标，有名称时提供无障碍语义，允许覆�
 test('通用界面图标沿用 currentColor，仓颉保留原始 PNG，LEC 产品图标均为纯矢量 SVG', () => {
   expect(renderToStaticMarkup(<Search size={18} />)).toContain('stroke="currentColor"');
   expect(renderToStaticMarkup(<icons.CangjieIcon />)).toContain('data:image/png;base64,');
-  expect(iconCatalog.filter((icon) => icon.file.endsWith('.svg'))).toHaveLength(112);
+  expect(iconCatalog.filter((icon) => icon.file.endsWith('.svg'))).toHaveLength(113);
   expect(renderToStaticMarkup(<icons.LineIcon />)).not.toContain('data:image/png;base64,');
   expect(renderToStaticMarkup(<icons.OrbitIcon />)).not.toContain('data:image/png;base64,');
 });
@@ -57,6 +57,7 @@ test('分类、单图标和旧入口导出同一组件，静态素材与 App Ico
   expect(products.SsoIcon).toBe(icons.SsoIcon);
   expect(products.DocIcon).toBe(icons.DocIcon);
   expect(products.DevtronIcon).toBe(icons.DevtronIcon);
+  expect(products.LecIconsIcon).toBe(icons.LecIconsIcon);
   expect(products.LecUiIcon).toBe(icons.LecUiIcon);
   expect(products.LecStudioIcon).toBe(icons.LecStudioIcon);
   expect(singleLine.LineIcon).toBe(icons.LineIcon);

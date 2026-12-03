@@ -6,3 +6,4 @@ export { SsoIcon } from "./sso.js";
 export { DocIcon } from "./doc.js";
 export { DevtronIcon } from "./devtron.js";
 export { LecUiIcon } from "./lec-ui.js";
+export { LecIconsIcon } from "./lec-icons.js";

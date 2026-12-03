@@ -12,7 +12,7 @@ npm install @lec-space/icons@1.4.0
 
 LEC 项目共用的 workspace 图标包，提供带原始配色的品牌图标、Lucide 界面图标、3D 表情与原始素材。
 
-当前包含 113 个品牌图标（112 个纯矢量 SVG、仓颉原始 PNG）、57 个界面图标与 90 个 3D 表情（78 个 Microsoft Fluent Emoji 3D WebP 与 12 个 LEC 原创 3D PNG），并附带 6 款 LEC 产品的 Apple Icon Composer 液态玻璃 App Icon 静态 PNG（默认 / 深色，256×256）。完整清单、来源及许可证记录在 [icons.json](icons.json)、[ui-icons.json](ui-icons.json) 和 [emoji.json](emoji.json)。
+当前包含 114 个品牌图标（113 个纯矢量 SVG、仓颉原始 PNG）、57 个界面图标与 90 个 3D 表情（78 个 Microsoft Fluent Emoji 3D WebP 与 12 个 LEC 原创 3D PNG），并附带 7 款 LEC 产品的 Apple Icon Composer 液态玻璃 App Icon 静态 PNG（默认 / 深色，256×256）。完整清单、来源及许可证记录在 [icons.json](icons.json)、[ui-icons.json](ui-icons.json) 和 [emoji.json](emoji.json)。
 
 ## React 用法
 
@@ -44,7 +44,7 @@ import pythonUrl from '@lec-space/icons/assets/languages/python.svg';
 
 | 分类 | 图标 |
 | --- | --- |
-| LEC 产品与品牌 | 乐程软件工作室（A 原貌）、Line、Orbit、SSO、Doc、devtron、lec-space/ui（含独立纯图形与 256×256 默认/深色液态玻璃 App Icon PNG） |
+| LEC 产品与品牌 | 乐程软件工作室（A 原貌）、Line、Orbit、SSO、Doc、devtron、lec-space/ui、lec-icons（含独立纯图形与 256×256 默认/深色液态玻璃 App Icon PNG） |
 | 语言与网页基础 | C、C++、C#、Python、Java、JavaScript、TypeScript、Go、Rust、Zig、仓颉、Kotlin、Swift、Ruby、PHP、Dart、Scala、Elixir、Erlang、Racket、Lua、Bash、HTML5、CSS3 |
 | 框架与运行时 | React、Vue、Angular、Svelte、Next.js、NestJS、Node.js、Bun、Vite、Tailwind CSS、GraphQL |
 | 数据库 | PostgreSQL、MySQL、MongoDB、Redis、SQLite |
@@ -92,7 +92,7 @@ PLAYWRIGHT_CHANNEL=chrome pnpm icons:test
 
 ## 维护
 
-原始素材按 `assets/products`、`assets/languages`、`assets/frameworks`、`assets/databases`、`assets/tools` 和 `assets/platforms` 分类，React 组件对应放在 `src/brand/` 的同名目录；6 款 LEC 产品的 Apple Icon Composer 液态玻璃 App Icon 静态 PNG（Default / Dark，256×256）存放在 `assets/products/app-icons/`，按静态路径引用而不内联到 JS 组件中。界面图标按导航、操作、状态、文件、成员消息、系统外观分组在 `src/ui/`。品牌图标组件由清单和原始素材生成，修改时先更新原图与 `icons.json`，然后运行以下命令。
+原始素材按 `assets/products`、`assets/languages`、`assets/frameworks`、`assets/databases`、`assets/tools` 和 `assets/platforms` 分类，React 组件对应放在 `src/brand/` 的同名目录；7 款 LEC 产品的 Apple Icon Composer 液态玻璃 App Icon 静态 PNG（Default / Dark，256×256）存放在 `assets/products/app-icons/`，按静态路径引用而不内联到 JS 组件中。界面图标按导航、操作、状态、文件、成员消息、系统外观分组在 `src/ui/`。品牌图标组件由清单和原始素材生成，修改时先更新原图与 `icons.json`，然后运行以下命令。
 
 ```sh
 pnpm --filter @lec-space/icons generate
@@ -109,7 +109,7 @@ pnpm --filter @lec-space/icons build
 - 清单中标注为 Devicon 来源的品牌 SVG 固定到对应的上游提交，MIT 许可见 [licenses/devicon-MIT.txt](licenses/devicon-MIT.txt)。
 - 社区与平台图标的矢量路径来自 Simple Icons，按品牌主色着色。上游提交见 `icons.json`，CC0-1.0 许可见 [licenses/simple-icons-CC0-1.0.txt](licenses/simple-icons-CC0-1.0.txt)。
 - 仓颉图标从现有工作台迁入，来源为仓颉官方 VS Code 扩展，保留 PNG 和 [原始许可](licenses/cangjie-Apache-2.0.txt)。
-- 乐程软件工作室（A 原貌）以及 Line、Orbit、SSO、Doc、lec-space/ui 图标为 LEC 软件工作室原创矢量与 Icon Composer 成品；devtron 图标改编自 Devtron 官方图标（Apache-2.0），来源与许可均记录在 `icons.json`。
+- 乐程软件工作室（A 原貌）以及 Line、Orbit、SSO、Doc、lec-space/ui、lec-icons 图标为 LEC 软件工作室原创矢量与 Icon Composer 成品；devtron 图标改编自 Devtron 官方图标（Apache-2.0），来源与许可均记录在 `icons.json`。
 - 界面图标由依赖的 `lucide-react` 提供，ISC 许可及部分图标的 Feather MIT 许可见 [licenses/lucide-ISC-MIT.txt](licenses/lucide-ISC-MIT.txt)。
 
 第三方标识的使用需遵守其品牌规范。

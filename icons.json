@@ -717,6 +717,19 @@
     "source": "https://github.com/lec-org/lec-ui"
   },
   {
+    "name": "lec-icons",
+    "label": "lec-icons",
+    "component": "LecIconsIcon",
+    "category": "product",
+    "file": "products/lec-icons.svg",
+    "appIcons": {
+      "default": "products/app-icons/lec-icons-default.png",
+      "dark": "products/app-icons/lec-icons-dark.png"
+    },
+    "license": "LEC 软件工作室原创",
+    "source": "https://github.com/lec-org/lec-icons"
+  },
+  {
     "name": "wechat",
     "label": "微信",
     "component": "WeChatIcon",
